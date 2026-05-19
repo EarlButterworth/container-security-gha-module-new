@@ -45,7 +45,7 @@ jobs:
         uses: aws-actions/configure-aws-credentials@v4
         with:
           aws-region: us-east-1
-          role-to-assume: arn:aws:iam::XXXXXXXXXXXX:role/workshop-github-action-iam-role # Replace this with the IAM role created for this module.
+          role-to-assume: arn:aws:iam::339713072982:role/cfn-SecurityHubInspectorLa-GitHubActionsServiceRole-TCfnrEPpWlrv # Replace this with the IAM role created for this module.
 
       # The below step will scan the container image built in the previous step.
       # The step will display the findings and save them in various supported formats
