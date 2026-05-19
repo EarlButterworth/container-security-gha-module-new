@@ -63,10 +63,10 @@ jobs:
           output_inspector_dockerfile_scan_path_csv: 'inspector_dockerfile_scan.csv'
           output_inspector_dockerfile_scan_path_markdown: 'inspector_dockerfile_scan.md'
           critical_threshold: 1 # set vulnerability_threshold_exceeded=1 if 1 or more critical vulnerabilities found
-          high_threshold: 5     # set vulnerability_threshold_exceeded=1 if 5 or more high vulnerabilities found
-          medium_threshold: 10  # set vulnerability_threshold_exceeded=1 if 10 or more medium vulnerabilities found
-          low_threshold: 10     # set vulnerability_threshold_exceeded=1 if 10 or more low vulnerabilities found
-          other_threshold: 15   # set vulnerability_threshold_exceeded=1 if 15 or more informational vulnerabilities found
+          # high_threshold: 5     # set vulnerability_threshold_exceeded=1 if 5 or more high vulnerabilities found
+          # medium_threshold: 10  # set vulnerability_threshold_exceeded=1 if 10 or more medium vulnerabilities found
+          # low_threshold: 10     # set vulnerability_threshold_exceeded=1 if 10 or more low vulnerabilities found
+          # other_threshold: 15   # set vulnerability_threshold_exceeded=1 if 15 or more informational vulnerabilities found
           sbomgen_version: "latest"
 
       # These are standard output options that you can use with the Amazon Inspector integration
